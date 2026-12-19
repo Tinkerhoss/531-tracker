@@ -1,0 +1,19 @@
+{
+  "name": "Wendler 5/3/1 Companion (KG)",
+  "short_name": "5/3/1 KG",
+  "description": "Offline-first Wendler 5/3/1 & 5's PRO metric workout tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%234f46e5'/%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='36' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M138 138l236 236'/%3E%3Cpath d='M360 112l40 40'/%3E%3Cpath d='M316 156l40 40'/%3E%3Cpath d='M156 316l40 40'/%3E%3Cpath d='M112 360l40 40'/%3E%3Cpath d='M280 76L76 280'/%3E%3Cpath d='M436 232L232 436'/%3E%3C/g%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
